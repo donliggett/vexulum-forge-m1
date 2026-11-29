@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Generated balance constants. Do not edit: regenerate from the balance targets. */
+#ifndef FORGE_IDS_H
+#define FORGE_IDS_H
+
+#define FORGE_LEVEL_CAP 30
+#define FORGE_KIT_ATTACK 4
+#define FORGE_KIT_DEFENSE 6
+#define FORGE_START_HEAL_ITEMS 3
+#define FORGE_HEAL_AMOUNT 36
+#define FORGE_GEAR_PRICE_TIER2 48
+#define FORGE_HIT_PERCENT 90
+#define FORGE_FLIGHT1_FIGHTS 5
+#define FORGE_FLIGHT1_END_LEVEL 3
+
+enum { FORGE_ROLE_NORMAL, FORGE_ROLE_GLASS, FORGE_ROLE_TANK, FORGE_ROLE_BOSS, FORGE_ROLE_COUNT };
+enum { FORGE_CLASS_GUARDIAN, FORGE_CLASS_STRIKER, FORGE_CLASS_MEDIC, FORGE_CLASS_TECH, FORGE_CLASS_COUNT };
+
+#endif /* FORGE_IDS_H */

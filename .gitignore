@@ -1,0 +1,16 @@
+# Build output
+build/
+*.o
+*.elf
+*.map
+*.bin
+
+# Built app (published as a release asset, not committed)
+*.m1app
+
+# Local test files (see docs/building.md)
+*.pak
+*.pbm
+sd/
+shots/
+fonts/
